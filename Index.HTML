@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Beast Mode Fitness – Krishna</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: #050816;
+            color: #f5f5f5;
+        }
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            background: radial-gradient(circle at top, #ff416c 0, #050816 55%);
+        }
+        .hero-text {
+            flex: 1 1 320px;
+            max-width: 500px;
+            padding: 20px;
+        }
+        .hero-text h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            color: #ffcc00;
+        }
+        .hero-text h2 {
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            color: #ff8a5c;
+        }
+        .hero-text p {
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        .badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+        .badge {
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.15);
+            font-size: 0.85rem;
+        }
+        .cta-btn {
+            display: inline-block;
+            padding: 12px 26px;
+            border-radius: 999px;
+            background: linear-gradient(135deg,#ff416c,#ff4b2b);
+            border: none;
+            color: #fff;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .hero-image {
+            flex: 1 1 280px;
+            max-width: 420px;
+            padding: 20px;
+        }
+        .hero-image img {
+            width: 100%;
+            border-radius: 20px;
+            border: 3px solid #ffcc00;
+            object-fit: cover;
+        }
+        .section {
+            padding: 40px 20px;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+        .section h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #ffcc00;
+            text-align: center;
+        }
+        .section p {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .grid {
+            display: grid;
+            gap: 20px;
+        }
+        @media (min-width:700px){
+            .grid-3 { grid-template-columns: repeat(3,1fr); }
+        }
+        .card {
+            background: #111827;
+            border-radius: 14px;
+            padding: 18px;
+            border: 1px solid rgba(255,255,255,0.12);
+        }
+        .card h4 {
+            margin-bottom: 8px;
+            color: #ff8a5c;
+        }
+        .highlight {
+            color: #ffcc00;
+            font-weight: bold;
+        }
+        .contact-box {
+            text-align: center;
+            background: #111827;
+            border-radius: 16px;
+            padding: 20px;
+            border: 1px solid rgba(255,255,255,0.12);
+        }
+        .contact-box a {
+            color: #ffcc00;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 16px;
+            font-size: 0.8rem;
+            color: #aaaaaa;
+            border-top: 1px solid rgba(255,255,255,0.12);
+        }
+    </style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Transform Your Physique</h1>
+        <h2>Online Coaching by Krishna</h2>
+        <p>
+            Join an intense, no‑nonsense gym program that helped me build a strong back,
+            wide shoulders and defined arms. I’ll guide you with clear workouts,
+            Indian‑friendly diet tips and accountability.
+        </p>
+        <div class="badges">
+            <div class="badge">Lean bulk & fat loss</div>
+            <div class="badge">Home + Gym friendly plans</div>
+            <div class="badge">WhatsApp check‑ins</div>
+        </div>
+        <a href="#contact" class="cta-btn">Start Your Transformation</a>
+    </div>
+
+    <div class="hero-image">
+        <!-- Make sure this file is in the same folder as index.html -->
+        <img src="WhatsApp-Image-2025-12-18-at-17.36.14.jpg" alt="Krishna flexing back and biceps">
+    </div>
+</section>
+
+<!-- PROGRAM DETAILS -->
+<section class="section">
+    <h3>What You Get</h3>
+    <p>Simple, practical plan that fits a busy student or working schedule. No fancy equipment needed.</p>
+
+    <div class="grid grid-3">
+        <div class="card">
+            <h4>Workout Plan</h4>
+            <p>
+                4–5 day split focusing on <span class="highlight">back, shoulders, chest, legs and core</span>.
+                Progressive overload so you keep growing every week.
+            </p>
+        </div>
+        <div class="card">
+            <h4>Nutrition Guidance</h4>
+            <p>
+                Easy Indian diet suggestions for muscle gain or fat loss.
+                Protein targets, sample meals and realistic habit tips.
+            </p>
+        </div>
+        <div class="card">
+            <h4>Support & Check‑ins</h4>
+            <p>
+                Weekly WhatsApp check‑ins, form feedback (photos/videos)
+                and plan adjustments based on your progress.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- WHO IT'S FOR -->
+<section class="section">
+    <h3>Who This Is For</h3>
+    <div class="grid grid-3">
+        <div class="card">
+            <h4>Beginners</h4>
+            <p>Want to start lifting safely with a clear step‑by‑step plan.</p>
+        </div>
+        <div class="card">
+            <h4>Skinny‑Fat Guys</h4>
+            <p>Want broad shoulders, bigger arms and a tighter waist.</p>
+        </div>
+        <div class="card">
+            <h4>Busy Students</h4>
+            <p>Need efficient workouts that fit around classes and work.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <h3>Ready to Train?</h3>
+    <div class="contact-box">
+        <p>Send me a message with “<span class="highlight">BEAST MODE</span>” and a recent photo.</p>
+        <p>We’ll talk goals, timeline and create your personal plan.</p>
+        <p style="margin-top:10px;">
+            WhatsApp:
+            <a href="https://wa.me/919956070369" target="_blank">+91‑9956070369</a>
+        </p>
+        <p>Email:
+            <a href="mailto:krishna574746@gmail.com" target="_blank">
+                krishna574746@gmail.com
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2025 Beast Mode Fitness · Built by Krishna
+</footer>
+
+</body>
+</html>
